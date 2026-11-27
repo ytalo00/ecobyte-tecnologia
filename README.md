@@ -10,6 +10,6 @@ A EcoByte Tecnologia surgiu em 2023, a partir da ideia de unir inovação tecnol
 - **Local:** Centro, Piripiri, PI - CEP 64260-000
 
 ## Equipe
-- **Ytalo Andrade** — CEO e Desenvolvedor Full Stack
+- **Ytalo Andrade** — CEO e Engenheiro de Software
 - **Camila Souza** — Analista de Dados
 - **Rafael Mendes** — Especialista em Infraestrutura de TI
