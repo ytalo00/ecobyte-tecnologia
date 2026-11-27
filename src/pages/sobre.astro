@@ -1,68 +1,36 @@
-<html lang="pt-BR">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Sobre Nós | EcoByte Tecnologia</title>
-	</head>
-	<body>
-		<header>
-			<strong>EcoByte Tecnologia</strong>
-			<nav>
-				<ul>
-					<li><a href="/">Início</a></li>
-					<li><a href="/sobre">Sobre</a></li>
-					<li><a href="/equipe">Equipe</a></li>
-					<li><a href="/contato">Contato</a></li>
-				</ul>
-			</nav>
-		</header>
+---
+import LayoutBase from '../layouts/LayoutBase.astro';
+import { empresa } from '../data/empresa.js';
+---
 
-		<main>
-			<section>
-				<h1>Sobre a EcoByte Tecnologia</h1>
-				<p>A EcoByte Tecnologia surgiu em 2023, a partir da ideia de unir inovação tecnológica e responsabilidade ambiental. Fundada por profissionais interessados em utilizar a informática como ferramenta de transformação, a empresa tem como propósito desenvolver soluções digitais que contribuam para a redução dos impactos ambientais, incentivando o uso consciente dos recursos, a digitalização de processos e o descarte responsável de equipamentos eletrônicos. Dessa forma, a EcoByte busca demonstrar que o avanço tecnológico pode caminhar lado a lado com a preservação do meio ambiente.</p>
-			</section>
+<LayoutBase 
+	titulo="Sobre Nós" 
+	descricao={`Conheça a história e os valores da ${empresa.nome}.`}
+>
+	<section>
+		<h1>Sobre a {empresa.nome}</h1>
+		<p>{empresa.historia}</p>
+	</section>
 
-			<section>
-				<h2>Missão</h2>
-				<p>Desenvolver soluções tecnológicas sustentáveis que facilitem o cotidiano de pessoas e empresas, reduzindo impactos ambientais e promovendo o uso responsável da tecnologia.</p>
-			</section>
+	<section>
+		<h2>Missão</h2>
+		<p>{empresa.missao}</p>
+	</section>
 
-			<section>
-				<h2>Visão</h2>
-				<p>Tornar-se referência regional em tecnologia sustentável, reconhecida pela inovação, qualidade e compromisso com a preservação ambiental até 2030.</p>
-			</section>
+	<section>
+		<h2>Visão</h2>
+		<p>{empresa.visao}</p>
+	</section>
 
-			<section>
-				<h2>Nossos Valores</h2>
-				<ul>
-					<li>
-						<h3>Responsabilidade ambiental</h3>
-						<p>Compromisso com a redução dos impactos ambientais.</p>
-					</li>
-					<li>
-						<h3>Sustentabilidade</h3>
-						<p>Equilíbrio entre desenvolvimento tecnológico e preservação ambiental.</p>
-					</li>
-					<li>
-						<h3>Inovação</h3>
-						<p>Busca constante por soluções tecnológicas criativas.</p>
-					</li>
-                    <li>
-						<h3>Ética</h3>
-						<p>Respeito, transparência e responsabilidade nas atividades.</p>
-					</li>
-                    <li>
-						<h3>Colaboração</h3>
-						<p>Valorização do trabalho em equipe.</p>
-					</li>
-				</ul>
-			</section>
-		</main>
-
-		<footer>
-			<p>&copy; 2026 EcoByte Tecnologia. Todos os direitos reservados.</p>
-		</footer>
-	</body>
-</html>
+	<section>
+		<h2>Nossos Valores</h2>
+		<ul>
+			{empresa.valores.map((valor) => (
+				<li>
+					<h3>{valor.titulo}</h3>
+					<p>{valor.descricao}</p>
+				</li>
+			))}
+		</ul>
+	</section>
+</LayoutBase>

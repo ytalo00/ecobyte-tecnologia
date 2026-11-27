@@ -1,51 +1,23 @@
+---
+import LayoutBase from '../layouts/LayoutBase.astro';
+import { empresa } from '../data/empresa.js';
+---
 
-<html lang="pt-BR">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Nossa Equipe | EcoByte Tecnologia</title>
-	</head>
-	<body>
-		<header>
-			<strong>EcoByte Tecnologia</strong>
-			<nav>
-				<ul>
-					<li><a href="/">Início</a></li>
-					<li><a href="/sobre">Sobre</a></li>
-					<li><a href="/equipe">Equipe</a></li>
-					<li><a href="/contato">Contato</a></li>
-				</ul>
-			</nav>
-		</header>
-
-		<main>
-			<section>
-				<h1>Nossa Equipe Técnica</h1>
-				<p>Conheça os profissionais que unem tecnologia, inovação e sustentabilidade para desenvolver soluções digitais responsáveis e eficientes.</p>
-				<ul>
-					<li>
-						<h2>Ytalo Andrade</h2>
-						<strong>CEO e Desenvolvedor Full Stack</strong>
-						<p>Responsável pelo desenvolvimento de sistemas, sites e aplicações digitais, buscando criar soluções tecnológicas eficientes e alinhadas aos princípios da sustentabilidade.</p>
-					</li>
-					<li>
-						<h2>Camila Souza</h2>
-						<strong>Analista de Dados</strong>
-						<p>Responsável pela organização, análise e interpretação de dados, contribuindo para a otimização de processos e o desenvolvimento de soluções inteligentes.</p>
-					</li>
-					<li>
-						<h2>Rafael Mendes</h2>
-						<strong>Especialista em Infraestrutura de TI</strong>
-						<p>Responsável pela administração de servidores, redes e infraestrutura tecnológica, buscando garantir segurança, eficiência e utilização responsável dos recursos.</p>
-					</li>
-				</ul>
-			</section>
-		</main>
-
-		<footer>
-			<p>&copy; 2026 EcoByte Tecnologia. Todos os direitos reservados.</p>
-			<p>Inovação digital, futuro sustentável.</p>
-		</footer>
-	</body>
-</html>
+<LayoutBase 
+	titulo="Nossa Equipe" 
+	descricao={`Conheça os profissionais por trás da ${empresa.nome}.`}
+>
+	<section>
+		<h1>Nossa Equipe Técnica</h1>
+		<p>Conheça os profissionais que transformam requisitos de negócio em soluções de software seguras e escaláveis</p>
+		<ul>
+			{empresa.equipe.map((membro) => (
+				<li>
+					<h2>{membro.nome}</h2>
+					<strong>{membro.cargo}</strong>
+					<p>{membro.descricao}</p>
+				</li>
+			))}
+		</ul>
+	</section>
+</LayoutBase>
