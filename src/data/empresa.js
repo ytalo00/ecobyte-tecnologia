@@ -51,6 +51,13 @@ export const empresa = {
       descricao: "Responsável pelo desenvolvimento de sistemas, sites e aplicações digitais, buscando criar soluções tecnológicas eficientes e alinhadas aos princípios da sustentabilidade."
     },
     {
+      nome: "Beatriz Lima",
+      cargo: "Especialista em Cibersegurança",
+      foto: "/images/beatriz.jpg",
+      alt: "Foto de Beatriz Lima",
+      descricao: "Responsável pela segurança dos sistemas, proteção de dados e identificação de vulnerabilidades, contribuindo para a confiabilidade e segurança das soluções tecnológicas desenvolvidas pela EcoByte."
+    },
+    {
       nome: "Camila Souza",
       cargo: "Analista de Dados",
       foto: "/images/camila.jpg",
