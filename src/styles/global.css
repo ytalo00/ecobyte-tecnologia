@@ -1,11 +1,12 @@
 
 /* src/styles/global.css */
 :root {
-  /* Paleta de Cores baseada na logo EcoByte */
-  --cor-primaria: #183A2B; /* Verde-floresta escuro */
-  --cor-secundaria: #6B9E78; /* Verde principal */
-  --cor-destaque: #A8D5B5; /* Verde pastel */
+  
+  --cor-primaria: #183A2B; 
+  --cor-secundaria: #6B9E78; 
+  --cor-destaque: #A8D5B5; 
   --cor-fundo: #ffffff;
+  --cor-fundo-cartao: #e4f5e4; 
   --cor-fundo-alt: #f4f8f4;
   --cor-texto: #334155;
   --cor-texto-secundario: #64748b;
@@ -13,10 +14,10 @@
   --cor-texto-invertido-suave: #d1e5d5;
   --cor-borda: #dce8de;
 
-  /* Variável para o Hero */
+  
   --cor-hero-fim: #315C43;
 
-  /* Degradês Globais */
+  
   --degrade-marca: linear-gradient(
     90deg,
     var(--cor-secundaria),
@@ -28,7 +29,7 @@
     var(--cor-hero-fim)
   );
 
-  /* Variáveis Estruturais */
+  
   --borda-raio: 8px;
   --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   --sombra-cartao-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
