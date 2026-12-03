@@ -13,3 +13,4 @@ A EcoByte Tecnologia surgiu em 2023, a partir da ideia de unir inovação tecnol
 - **Ytalo Andrade** — CEO e Engenheiro de Software
 - **Camila Souza** — Analista de Dados
 - **Rafael Mendes** — Especialista em Infraestrutura de TI
+- **Beatriz Lima** — Analista de Dados
